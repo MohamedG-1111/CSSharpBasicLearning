@@ -1,0 +1,59 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ProjectTwo/1.0.0": {
+        "dependencies": {
+          "Ghwail.FaceBookComments.First1111.Unique20250729": "1.0.0"
+        },
+        "runtime": {
+          "ProjectTwo.dll": {}
+        }
+      },
+      "Ghwail.FaceBookComments.First1111.Unique20250729/1.0.0": {
+        "dependencies": {
+          "Humanizer.Core": "2.14.1"
+        },
+        "runtime": {
+          "lib/net9.0/FaceBookCommentsCreation.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Humanizer.Core/2.14.1": {
+        "runtime": {
+          "lib/net6.0/Humanizer.dll": {
+            "assemblyVersion": "2.14.0.0",
+            "fileVersion": "2.14.1.48190"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ProjectTwo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ghwail.FaceBookComments.First1111.Unique20250729/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Td++oyioI7Ap9h/bf/nDb5XmFHbRZGv7WhYuv2Kc9SyE4TO4/AOGJM9e15+ieEbi5cA0AIGkRJlEQwgeD3nbfQ==",
+      "path": "ghwail.facebookcomments.first1111.unique20250729/1.0.0",
+      "hashPath": "ghwail.facebookcomments.first1111.unique20250729.1.0.0.nupkg.sha512"
+    },
+    "Humanizer.Core/2.14.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lQKvtaTDOXnoVJ20ibTuSIOf2i0uO0MPbDhd1jm238I+U/2ZnRENj0cktKZhtchBMtCUSRQ5v4xBCUbKNmyVMw==",
+      "path": "humanizer.core/2.14.1",
+      "hashPath": "humanizer.core.2.14.1.nupkg.sha512"
+    }
+  }
+}

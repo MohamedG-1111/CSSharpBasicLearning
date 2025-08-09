@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\Records\StructRecord\bin\Debug\net8.0\StructRecord.exe
+D:\Route Tasks\C#\Test\Records\StructRecord\bin\Debug\net8.0\StructRecord.deps.json
+D:\Route Tasks\C#\Test\Records\StructRecord\bin\Debug\net8.0\StructRecord.runtimeconfig.json
+D:\Route Tasks\C#\Test\Records\StructRecord\bin\Debug\net8.0\StructRecord.dll
+D:\Route Tasks\C#\Test\Records\StructRecord\bin\Debug\net8.0\StructRecord.pdb
+D:\Route Tasks\C#\Test\Records\StructRecord\obj\Debug\net8.0\StructRecord.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Records\StructRecord\obj\Debug\net8.0\StructRecord.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Records\StructRecord\obj\Debug\net8.0\StructRecord.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Records\StructRecord\obj\Debug\net8.0\StructRecord.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Records\StructRecord\obj\Debug\net8.0\StructRecord.sourcelink.json
+D:\Route Tasks\C#\Test\Records\StructRecord\obj\Debug\net8.0\StructRecord.dll
+D:\Route Tasks\C#\Test\Records\StructRecord\obj\Debug\net8.0\refint\StructRecord.dll
+D:\Route Tasks\C#\Test\Records\StructRecord\obj\Debug\net8.0\StructRecord.pdb
+D:\Route Tasks\C#\Test\Records\StructRecord\obj\Debug\net8.0\StructRecord.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Records\StructRecord\obj\Debug\net8.0\ref\StructRecord.dll

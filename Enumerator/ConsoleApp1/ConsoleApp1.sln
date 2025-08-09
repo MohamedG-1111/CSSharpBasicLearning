@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enumerator", "ConsoleApp1\Enumerator.csproj", "{04D54339-644E-4250-A378-A5478062B84A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnumeratorWithGeneric", "EnumeratorWithGeneric\EnumeratorWithGeneric.csproj", "{B2809A6D-D408-47D7-9C4D-7A68C261E6A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnumerableWithYield", "EnumerableWithYield\EnumerableWithYield.csproj", "{F84D0E5C-0B9C-4FC8-A134-5D4246433864}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04D54339-644E-4250-A378-A5478062B84A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04D54339-644E-4250-A378-A5478062B84A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04D54339-644E-4250-A378-A5478062B84A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04D54339-644E-4250-A378-A5478062B84A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2809A6D-D408-47D7-9C4D-7A68C261E6A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2809A6D-D408-47D7-9C4D-7A68C261E6A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2809A6D-D408-47D7-9C4D-7A68C261E6A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2809A6D-D408-47D7-9C4D-7A68C261E6A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F84D0E5C-0B9C-4FC8-A134-5D4246433864}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F84D0E5C-0B9C-4FC8-A134-5D4246433864}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F84D0E5C-0B9C-4FC8-A134-5D4246433864}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F84D0E5C-0B9C-4FC8-A134-5D4246433864}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

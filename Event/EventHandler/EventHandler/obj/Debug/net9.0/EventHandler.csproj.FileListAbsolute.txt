@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\bin\Debug\net9.0\EventHandler.exe
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\bin\Debug\net9.0\EventHandler.deps.json
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\bin\Debug\net9.0\EventHandler.runtimeconfig.json
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\bin\Debug\net9.0\EventHandler.dll
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\bin\Debug\net9.0\EventHandler.pdb
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\obj\Debug\net9.0\EventHandler.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\obj\Debug\net9.0\EventHandler.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\obj\Debug\net9.0\EventHandler.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\obj\Debug\net9.0\EventHandler.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\obj\Debug\net9.0\EventHandler.sourcelink.json
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\obj\Debug\net9.0\EventHandler.dll
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\obj\Debug\net9.0\refint\EventHandler.dll
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\obj\Debug\net9.0\EventHandler.pdb
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\obj\Debug\net9.0\EventHandler.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Event\EventHandler\EventHandler\obj\Debug\net9.0\ref\EventHandler.dll

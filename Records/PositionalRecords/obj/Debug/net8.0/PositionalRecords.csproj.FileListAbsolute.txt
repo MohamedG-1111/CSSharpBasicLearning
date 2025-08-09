@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\Records\PositionalRecords\bin\Debug\net8.0\PositionalRecords.exe
+D:\Route Tasks\C#\Test\Records\PositionalRecords\bin\Debug\net8.0\PositionalRecords.deps.json
+D:\Route Tasks\C#\Test\Records\PositionalRecords\bin\Debug\net8.0\PositionalRecords.runtimeconfig.json
+D:\Route Tasks\C#\Test\Records\PositionalRecords\bin\Debug\net8.0\PositionalRecords.dll
+D:\Route Tasks\C#\Test\Records\PositionalRecords\bin\Debug\net8.0\PositionalRecords.pdb
+D:\Route Tasks\C#\Test\Records\PositionalRecords\obj\Debug\net8.0\PositionalRecords.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Records\PositionalRecords\obj\Debug\net8.0\PositionalRecords.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Records\PositionalRecords\obj\Debug\net8.0\PositionalRecords.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Records\PositionalRecords\obj\Debug\net8.0\PositionalRecords.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Records\PositionalRecords\obj\Debug\net8.0\PositionalRecords.sourcelink.json
+D:\Route Tasks\C#\Test\Records\PositionalRecords\obj\Debug\net8.0\PositionalRecords.dll
+D:\Route Tasks\C#\Test\Records\PositionalRecords\obj\Debug\net8.0\refint\PositionalRecords.dll
+D:\Route Tasks\C#\Test\Records\PositionalRecords\obj\Debug\net8.0\PositionalRecords.pdb
+D:\Route Tasks\C#\Test\Records\PositionalRecords\obj\Debug\net8.0\PositionalRecords.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Records\PositionalRecords\obj\Debug\net8.0\ref\PositionalRecords.dll

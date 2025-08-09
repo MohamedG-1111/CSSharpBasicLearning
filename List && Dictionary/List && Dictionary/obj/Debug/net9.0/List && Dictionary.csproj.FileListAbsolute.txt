@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\bin\Debug\net9.0\List && Dictionary.exe
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\bin\Debug\net9.0\List && Dictionary.deps.json
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\bin\Debug\net9.0\List && Dictionary.runtimeconfig.json
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\bin\Debug\net9.0\List && Dictionary.dll
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\bin\Debug\net9.0\List && Dictionary.pdb
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\obj\Debug\net9.0\List && Dictionary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\obj\Debug\net9.0\List && Dictionary.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\obj\Debug\net9.0\List && Dictionary.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\obj\Debug\net9.0\List && Dictionary.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\obj\Debug\net9.0\List && Dictionary.sourcelink.json
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\obj\Debug\net9.0\List && Dictionary.dll
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\obj\Debug\net9.0\refint\List && Dictionary.dll
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\obj\Debug\net9.0\List && Dictionary.pdb
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\obj\Debug\net9.0\List && Dictionary.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\List && Dictionary\List && Dictionary\obj\Debug\net9.0\ref\List && Dictionary.dll

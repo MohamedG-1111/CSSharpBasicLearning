@@ -1,0 +1,14 @@
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\Enumerator.exe
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\Enumerator.deps.json
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\Enumerator.runtimeconfig.json
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\Enumerator.dll
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\Enumerator.pdb
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\Enumerator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\Enumerator.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\Enumerator.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\Enumerator.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\Enumerator.dll
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\refint\Enumerator.dll
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\Enumerator.pdb
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\Enumerator.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Enumerator\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ref\Enumerator.dll

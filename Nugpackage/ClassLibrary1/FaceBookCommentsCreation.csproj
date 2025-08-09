@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+
+		<PackageId>Ghwail.FaceBookComments.First1111.Unique20250729</PackageId>
+		<Title>Ghwail FaceBook Comments First</Title>
+		<Authors>Ghwail</Authors>
+		<Version>1.0.0</Version>
+		<Description>My First NuGet Package</Description>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Humanizer.Core" Version="2.14.1" />
+	</ItemGroup>
+
+</Project>

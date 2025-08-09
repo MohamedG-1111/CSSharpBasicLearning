@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\Event\Example01\bin\Debug\net9.0\Example01.exe
+D:\Route Tasks\C#\Test\Event\Example01\bin\Debug\net9.0\Example01.deps.json
+D:\Route Tasks\C#\Test\Event\Example01\bin\Debug\net9.0\Example01.runtimeconfig.json
+D:\Route Tasks\C#\Test\Event\Example01\bin\Debug\net9.0\Example01.dll
+D:\Route Tasks\C#\Test\Event\Example01\bin\Debug\net9.0\Example01.pdb
+D:\Route Tasks\C#\Test\Event\Example01\obj\Debug\net9.0\Example01.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Event\Example01\obj\Debug\net9.0\Example01.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Event\Example01\obj\Debug\net9.0\Example01.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Event\Example01\obj\Debug\net9.0\Example01.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Event\Example01\obj\Debug\net9.0\Example01.sourcelink.json
+D:\Route Tasks\C#\Test\Event\Example01\obj\Debug\net9.0\Example01.dll
+D:\Route Tasks\C#\Test\Event\Example01\obj\Debug\net9.0\refint\Example01.dll
+D:\Route Tasks\C#\Test\Event\Example01\obj\Debug\net9.0\Example01.pdb
+D:\Route Tasks\C#\Test\Event\Example01\obj\Debug\net9.0\Example01.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Event\Example01\obj\Debug\net9.0\ref\Example01.dll

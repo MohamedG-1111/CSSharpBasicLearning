@@ -1,0 +1,14 @@
+D:\Route Tasks\C#\Test\train\bin\Debug\net9.0\train.exe
+D:\Route Tasks\C#\Test\train\bin\Debug\net9.0\train.deps.json
+D:\Route Tasks\C#\Test\train\bin\Debug\net9.0\train.runtimeconfig.json
+D:\Route Tasks\C#\Test\train\bin\Debug\net9.0\train.dll
+D:\Route Tasks\C#\Test\train\bin\Debug\net9.0\train.pdb
+D:\Route Tasks\C#\Test\train\obj\Debug\net9.0\train.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\train\obj\Debug\net9.0\train.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\train\obj\Debug\net9.0\train.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\train\obj\Debug\net9.0\train.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\train\obj\Debug\net9.0\train.dll
+D:\Route Tasks\C#\Test\train\obj\Debug\net9.0\refint\train.dll
+D:\Route Tasks\C#\Test\train\obj\Debug\net9.0\train.pdb
+D:\Route Tasks\C#\Test\train\obj\Debug\net9.0\train.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\train\obj\Debug\net9.0\ref\train.dll

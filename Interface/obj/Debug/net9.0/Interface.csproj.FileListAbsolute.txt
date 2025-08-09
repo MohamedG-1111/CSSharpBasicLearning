@@ -1,0 +1,14 @@
+D:\Route Tasks\C#\Test\Interface\bin\Debug\net9.0\Interface.exe
+D:\Route Tasks\C#\Test\Interface\bin\Debug\net9.0\Interface.deps.json
+D:\Route Tasks\C#\Test\Interface\bin\Debug\net9.0\Interface.runtimeconfig.json
+D:\Route Tasks\C#\Test\Interface\bin\Debug\net9.0\Interface.dll
+D:\Route Tasks\C#\Test\Interface\bin\Debug\net9.0\Interface.pdb
+D:\Route Tasks\C#\Test\Interface\obj\Debug\net9.0\Interface.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Interface\obj\Debug\net9.0\Interface.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Interface\obj\Debug\net9.0\Interface.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Interface\obj\Debug\net9.0\Interface.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Interface\obj\Debug\net9.0\Interface.dll
+D:\Route Tasks\C#\Test\Interface\obj\Debug\net9.0\refint\Interface.dll
+D:\Route Tasks\C#\Test\Interface\obj\Debug\net9.0\Interface.pdb
+D:\Route Tasks\C#\Test\Interface\obj\Debug\net9.0\Interface.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Interface\obj\Debug\net9.0\ref\Interface.dll

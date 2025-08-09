@@ -1,0 +1,14 @@
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\bin\Debug\net9.0\Comparable.exe
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\bin\Debug\net9.0\Comparable.deps.json
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\bin\Debug\net9.0\Comparable.runtimeconfig.json
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\bin\Debug\net9.0\Comparable.dll
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\bin\Debug\net9.0\Comparable.pdb
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\obj\Debug\net9.0\Comparable.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\obj\Debug\net9.0\Comparable.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\obj\Debug\net9.0\Comparable.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\obj\Debug\net9.0\Comparable.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\obj\Debug\net9.0\Comparable.dll
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\obj\Debug\net9.0\refint\Comparable.dll
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\obj\Debug\net9.0\Comparable.pdb
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\obj\Debug\net9.0\Comparable.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Built-in-Interfaces\Comparable\Comparable\obj\Debug\net9.0\ref\Comparable.dll

@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\Queue\Queue\bin\Debug\net9.0\Queue.exe
+D:\Route Tasks\C#\Test\Queue\Queue\bin\Debug\net9.0\Queue.deps.json
+D:\Route Tasks\C#\Test\Queue\Queue\bin\Debug\net9.0\Queue.runtimeconfig.json
+D:\Route Tasks\C#\Test\Queue\Queue\bin\Debug\net9.0\Queue.dll
+D:\Route Tasks\C#\Test\Queue\Queue\bin\Debug\net9.0\Queue.pdb
+D:\Route Tasks\C#\Test\Queue\Queue\obj\Debug\net9.0\Queue.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Queue\Queue\obj\Debug\net9.0\Queue.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Queue\Queue\obj\Debug\net9.0\Queue.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Queue\Queue\obj\Debug\net9.0\Queue.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Queue\Queue\obj\Debug\net9.0\Queue.dll
+D:\Route Tasks\C#\Test\Queue\Queue\obj\Debug\net9.0\refint\Queue.dll
+D:\Route Tasks\C#\Test\Queue\Queue\obj\Debug\net9.0\Queue.pdb
+D:\Route Tasks\C#\Test\Queue\Queue\obj\Debug\net9.0\Queue.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Queue\Queue\obj\Debug\net9.0\ref\Queue.dll
+D:\Route Tasks\C#\Test\Queue\Queue\obj\Debug\net9.0\Queue.sourcelink.json

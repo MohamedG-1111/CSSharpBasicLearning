@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "LgffbWEnY1Y=",
+  "success": true,
+  "projectFilePath": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ProjectTwo\\ProjectTwo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MF\\.nuget\\packages\\ghwail.facebookcomments.first1111.unique20250729\\1.0.0\\ghwail.facebookcomments.first1111.unique20250729.1.0.0.nupkg.sha512",
+    "C:\\Users\\MF\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512"
+  ],
+  "logs": []
+}

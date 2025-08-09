@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "zr8hv0AQIjg=",
+  "success": true,
+  "projectFilePath": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ProjectOne\\ProjectOne.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MF\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512"
+  ],
+  "logs": []
+}

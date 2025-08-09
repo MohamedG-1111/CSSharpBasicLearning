@@ -1,0 +1,13 @@
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\bin\Release\net9.0\FaceBookCommentsCreation.deps.json
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\bin\Release\net9.0\FaceBookCommentsCreation.dll
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\bin\Release\net9.0\FaceBookCommentsCreation.pdb
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\obj\Release\net9.0\FaceBookCommentsCreation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\obj\Release\net9.0\FaceBookCommentsCreation.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\obj\Release\net9.0\FaceBookCommentsCreation.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\obj\Release\net9.0\FaceBookCommentsCreation.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\obj\Release\net9.0\FaceBookCommentsCreation.sourcelink.json
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\obj\Release\net9.0\FaceBookCommentsCreation.dll
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\obj\Release\net9.0\refint\FaceBookCommentsCreation.dll
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\obj\Release\net9.0\FaceBookCommentsCreation.pdb
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\obj\Release\net9.0\ref\FaceBookCommentsCreation.dll
+D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\obj\Release\net9.0\FaceBookCommentsCreation.csproj.AssemblyReference.cache

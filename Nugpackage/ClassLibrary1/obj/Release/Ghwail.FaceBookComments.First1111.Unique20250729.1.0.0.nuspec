@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Ghwail.FaceBookComments.First1111.Unique20250729</id>
+    <version>1.0.0</version>
+    <title>Ghwail FaceBook Comments First</title>
+    <authors>Ghwail</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <description>My First NuGet Package</description>
+    <repository type="git" commit="d7971fec35bae3c19a0ec1f54119e4ca4dcd08f8" />
+    <dependencies>
+      <group targetFramework="net9.0">
+        <dependency id="Humanizer.Core" version="2.14.1" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="D:\Route Tasks\C#\Test\Nugpackage\ClassLibrary1\bin\Release\net9.0\FaceBookCommentsCreation.dll" target="lib\net9.0\FaceBookCommentsCreation.dll" />
+  </files>
+</package>

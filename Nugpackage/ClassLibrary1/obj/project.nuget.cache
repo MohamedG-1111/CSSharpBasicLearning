@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "LUS0K2OHoJk=",
+  "success": true,
+  "projectFilePath": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ClassLibrary1\\FaceBookCommentsCreation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MF\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512"
+  ],
+  "logs": []
+}

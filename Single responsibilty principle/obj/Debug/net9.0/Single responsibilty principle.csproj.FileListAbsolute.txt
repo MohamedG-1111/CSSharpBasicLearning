@@ -1,0 +1,14 @@
+D:\Route Tasks\C#\test\Single responsibilty principle\bin\Debug\net9.0\Single responsibilty principle.exe
+D:\Route Tasks\C#\test\Single responsibilty principle\bin\Debug\net9.0\Single responsibilty principle.deps.json
+D:\Route Tasks\C#\test\Single responsibilty principle\bin\Debug\net9.0\Single responsibilty principle.runtimeconfig.json
+D:\Route Tasks\C#\test\Single responsibilty principle\bin\Debug\net9.0\Single responsibilty principle.dll
+D:\Route Tasks\C#\test\Single responsibilty principle\bin\Debug\net9.0\Single responsibilty principle.pdb
+D:\Route Tasks\C#\test\Single responsibilty principle\obj\Debug\net9.0\Single responsibilty principle.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\test\Single responsibilty principle\obj\Debug\net9.0\Single responsibilty principle.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\test\Single responsibilty principle\obj\Debug\net9.0\Single responsibilty principle.AssemblyInfo.cs
+D:\Route Tasks\C#\test\Single responsibilty principle\obj\Debug\net9.0\Single responsibilty principle.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\test\Single responsibilty principle\obj\Debug\net9.0\Single responsibilty principle.dll
+D:\Route Tasks\C#\test\Single responsibilty principle\obj\Debug\net9.0\refint\Single responsibilty principle.dll
+D:\Route Tasks\C#\test\Single responsibilty principle\obj\Debug\net9.0\Single responsibilty principle.pdb
+D:\Route Tasks\C#\test\Single responsibilty principle\obj\Debug\net9.0\Single responsibilty principle.genruntimeconfig.cache
+D:\Route Tasks\C#\test\Single responsibilty principle\obj\Debug\net9.0\ref\Single responsibilty principle.dll

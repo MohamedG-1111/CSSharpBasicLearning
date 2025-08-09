@@ -1,0 +1,14 @@
+D:\Route Tasks\C#\Test\DelegatesIdea\bin\Debug\net9.0\DelegatesIdea.exe
+D:\Route Tasks\C#\Test\DelegatesIdea\bin\Debug\net9.0\DelegatesIdea.deps.json
+D:\Route Tasks\C#\Test\DelegatesIdea\bin\Debug\net9.0\DelegatesIdea.runtimeconfig.json
+D:\Route Tasks\C#\Test\DelegatesIdea\bin\Debug\net9.0\DelegatesIdea.dll
+D:\Route Tasks\C#\Test\DelegatesIdea\bin\Debug\net9.0\DelegatesIdea.pdb
+D:\Route Tasks\C#\Test\DelegatesIdea\obj\Debug\net9.0\DelegatesIdea.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\DelegatesIdea\obj\Debug\net9.0\DelegatesIdea.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\DelegatesIdea\obj\Debug\net9.0\DelegatesIdea.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\DelegatesIdea\obj\Debug\net9.0\DelegatesIdea.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\DelegatesIdea\obj\Debug\net9.0\DelegatesIdea.dll
+D:\Route Tasks\C#\Test\DelegatesIdea\obj\Debug\net9.0\refint\DelegatesIdea.dll
+D:\Route Tasks\C#\Test\DelegatesIdea\obj\Debug\net9.0\DelegatesIdea.pdb
+D:\Route Tasks\C#\Test\DelegatesIdea\obj\Debug\net9.0\DelegatesIdea.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\DelegatesIdea\obj\Debug\net9.0\ref\DelegatesIdea.dll

@@ -1,0 +1,16 @@
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\bin\Debug\net9.0\Assemblies.exe
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\bin\Debug\net9.0\Assemblies.deps.json
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\bin\Debug\net9.0\Assemblies.runtimeconfig.json
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\bin\Debug\net9.0\Assemblies.dll
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\bin\Debug\net9.0\Assemblies.pdb
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\obj\Debug\net9.0\Assemblies.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\obj\Debug\net9.0\Assemblies.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\obj\Debug\net9.0\Assemblies.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\obj\Debug\net9.0\Assemblies.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\obj\Debug\net9.0\Assemblies.dll
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\obj\Debug\net9.0\refint\Assemblies.dll
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\obj\Debug\net9.0\Assemblies.pdb
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\obj\Debug\net9.0\Assemblies.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\obj\Debug\net9.0\ref\Assemblies.dll
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\bin\Debug\net9.0\Data\jsconfig1.json
+D:\Route Tasks\C#\Test\Assemblies\Assemblies\obj\Debug\net9.0\Assemblies.sourcelink.json

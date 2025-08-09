@@ -1,0 +1,14 @@
+D:\Route Tasks\C#\Test\EventEx01\bin\Debug\net9.0\EventEx01.exe
+D:\Route Tasks\C#\Test\EventEx01\bin\Debug\net9.0\EventEx01.deps.json
+D:\Route Tasks\C#\Test\EventEx01\bin\Debug\net9.0\EventEx01.runtimeconfig.json
+D:\Route Tasks\C#\Test\EventEx01\bin\Debug\net9.0\EventEx01.dll
+D:\Route Tasks\C#\Test\EventEx01\bin\Debug\net9.0\EventEx01.pdb
+D:\Route Tasks\C#\Test\EventEx01\obj\Debug\net9.0\EventEx01.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\EventEx01\obj\Debug\net9.0\EventEx01.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\EventEx01\obj\Debug\net9.0\EventEx01.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\EventEx01\obj\Debug\net9.0\EventEx01.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\EventEx01\obj\Debug\net9.0\EventEx01.dll
+D:\Route Tasks\C#\Test\EventEx01\obj\Debug\net9.0\refint\EventEx01.dll
+D:\Route Tasks\C#\Test\EventEx01\obj\Debug\net9.0\EventEx01.pdb
+D:\Route Tasks\C#\Test\EventEx01\obj\Debug\net9.0\EventEx01.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\EventEx01\obj\Debug\net9.0\ref\EventEx01.dll

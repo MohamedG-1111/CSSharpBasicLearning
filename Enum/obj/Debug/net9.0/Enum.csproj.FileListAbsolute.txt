@@ -1,0 +1,14 @@
+D:\Route Tasks\C#\Test\Enum\bin\Debug\net9.0\Enum.exe
+D:\Route Tasks\C#\Test\Enum\bin\Debug\net9.0\Enum.deps.json
+D:\Route Tasks\C#\Test\Enum\bin\Debug\net9.0\Enum.runtimeconfig.json
+D:\Route Tasks\C#\Test\Enum\bin\Debug\net9.0\Enum.dll
+D:\Route Tasks\C#\Test\Enum\bin\Debug\net9.0\Enum.pdb
+D:\Route Tasks\C#\Test\Enum\obj\Debug\net9.0\Enum.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Enum\obj\Debug\net9.0\Enum.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Enum\obj\Debug\net9.0\Enum.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Enum\obj\Debug\net9.0\Enum.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Enum\obj\Debug\net9.0\Enum.dll
+D:\Route Tasks\C#\Test\Enum\obj\Debug\net9.0\refint\Enum.dll
+D:\Route Tasks\C#\Test\Enum\obj\Debug\net9.0\Enum.pdb
+D:\Route Tasks\C#\Test\Enum\obj\Debug\net9.0\Enum.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Enum\obj\Debug\net9.0\ref\Enum.dll

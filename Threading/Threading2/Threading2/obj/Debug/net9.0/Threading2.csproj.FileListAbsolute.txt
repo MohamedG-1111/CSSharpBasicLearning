@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\bin\Debug\net9.0\Threading2.exe
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\bin\Debug\net9.0\Threading2.deps.json
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\bin\Debug\net9.0\Threading2.runtimeconfig.json
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\bin\Debug\net9.0\Threading2.dll
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\bin\Debug\net9.0\Threading2.pdb
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\obj\Debug\net9.0\Threading2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\obj\Debug\net9.0\Threading2.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\obj\Debug\net9.0\Threading2.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\obj\Debug\net9.0\Threading2.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\obj\Debug\net9.0\Threading2.sourcelink.json
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\obj\Debug\net9.0\Threading2.dll
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\obj\Debug\net9.0\refint\Threading2.dll
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\obj\Debug\net9.0\Threading2.pdb
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\obj\Debug\net9.0\Threading2.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Threading\Threading2\Threading2\obj\Debug\net9.0\ref\Threading2.dll

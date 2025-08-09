@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\obj\Debug\net9.0\EmployeeSalary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\obj\Debug\net9.0\EmployeeSalary.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\obj\Debug\net9.0\EmployeeSalary.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\obj\Debug\net9.0\EmployeeSalary.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\obj\Debug\net9.0\EmployeeSalary.sourcelink.json
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\bin\Debug\net9.0\EmployeeSalary.exe
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\bin\Debug\net9.0\EmployeeSalary.deps.json
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\bin\Debug\net9.0\EmployeeSalary.runtimeconfig.json
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\bin\Debug\net9.0\EmployeeSalary.dll
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\bin\Debug\net9.0\EmployeeSalary.pdb
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\obj\Debug\net9.0\EmployeeSalary.dll
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\obj\Debug\net9.0\refint\EmployeeSalary.dll
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\obj\Debug\net9.0\EmployeeSalary.pdb
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\obj\Debug\net9.0\EmployeeSalary.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Event\EmployeeSalary\obj\Debug\net9.0\ref\EmployeeSalary.dll

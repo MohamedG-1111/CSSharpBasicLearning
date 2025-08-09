@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\Records\records2\bin\Debug\net9.0\records2.exe
+D:\Route Tasks\C#\Test\Records\records2\bin\Debug\net9.0\records2.deps.json
+D:\Route Tasks\C#\Test\Records\records2\bin\Debug\net9.0\records2.runtimeconfig.json
+D:\Route Tasks\C#\Test\Records\records2\bin\Debug\net9.0\records2.dll
+D:\Route Tasks\C#\Test\Records\records2\bin\Debug\net9.0\records2.pdb
+D:\Route Tasks\C#\Test\Records\records2\obj\Debug\net9.0\records2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Records\records2\obj\Debug\net9.0\records2.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Records\records2\obj\Debug\net9.0\records2.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Records\records2\obj\Debug\net9.0\records2.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Records\records2\obj\Debug\net9.0\records2.sourcelink.json
+D:\Route Tasks\C#\Test\Records\records2\obj\Debug\net9.0\records2.dll
+D:\Route Tasks\C#\Test\Records\records2\obj\Debug\net9.0\refint\records2.dll
+D:\Route Tasks\C#\Test\Records\records2\obj\Debug\net9.0\records2.pdb
+D:\Route Tasks\C#\Test\Records\records2\obj\Debug\net9.0\records2.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Records\records2\obj\Debug\net9.0\ref\records2.dll

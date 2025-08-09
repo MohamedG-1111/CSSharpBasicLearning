@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\bin\Debug\net9.0\ExtensionOne.exe
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\bin\Debug\net9.0\ExtensionOne.deps.json
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\bin\Debug\net9.0\ExtensionOne.runtimeconfig.json
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\bin\Debug\net9.0\ExtensionOne.dll
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\bin\Debug\net9.0\ExtensionOne.pdb
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\obj\Debug\net9.0\ExtensionOne.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\obj\Debug\net9.0\ExtensionOne.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\obj\Debug\net9.0\ExtensionOne.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\obj\Debug\net9.0\ExtensionOne.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\obj\Debug\net9.0\ExtensionOne.sourcelink.json
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\obj\Debug\net9.0\ExtensionOne.dll
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\obj\Debug\net9.0\refint\ExtensionOne.dll
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\obj\Debug\net9.0\ExtensionOne.pdb
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\obj\Debug\net9.0\ExtensionOne.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Reflection\ExtensionOne\obj\Debug\net9.0\ref\ExtensionOne.dll

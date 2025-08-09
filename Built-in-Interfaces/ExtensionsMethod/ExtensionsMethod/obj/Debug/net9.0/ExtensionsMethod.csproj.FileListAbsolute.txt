@@ -1,0 +1,14 @@
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\bin\Debug\net9.0\ExtensionsMethod.exe
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\bin\Debug\net9.0\ExtensionsMethod.deps.json
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\bin\Debug\net9.0\ExtensionsMethod.runtimeconfig.json
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\bin\Debug\net9.0\ExtensionsMethod.dll
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\bin\Debug\net9.0\ExtensionsMethod.pdb
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\obj\Debug\net9.0\ExtensionsMethod.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\obj\Debug\net9.0\ExtensionsMethod.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\obj\Debug\net9.0\ExtensionsMethod.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\obj\Debug\net9.0\ExtensionsMethod.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\obj\Debug\net9.0\ExtensionsMethod.dll
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\obj\Debug\net9.0\refint\ExtensionsMethod.dll
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\obj\Debug\net9.0\ExtensionsMethod.pdb
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\obj\Debug\net9.0\ExtensionsMethod.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Built-in-Interfaces\ExtensionsMethod\ExtensionsMethod\obj\Debug\net9.0\ref\ExtensionsMethod.dll

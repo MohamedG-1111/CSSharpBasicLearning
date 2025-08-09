@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39AFD8C4-FEFD-4031-8735-B6812E5A2008}|ClassLibrary1\\FaceBookCommentsCreation.csproj|d:\\route tasks\\c#\\test\\nugpackage\\classlibrary1\\facebookcomments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39AFD8C4-FEFD-4031-8735-B6812E5A2008}|ClassLibrary1\\FaceBookCommentsCreation.csproj|solutionrelative:classlibrary1\\facebookcomments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5CACF1-5078-47F9-A496-A3EED9FEAF54}|ProjectTwo\\ProjectTwo.csproj|d:\\route tasks\\c#\\test\\nugpackage\\projecttwo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5CACF1-5078-47F9-A496-A3EED9FEAF54}|ProjectTwo\\ProjectTwo.csproj|solutionrelative:projecttwo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5CACF1-5078-47F9-A496-A3EED9FEAF54}|ProjectTwo\\ProjectTwo.csproj|d:\\route tasks\\c#\\test\\nugpackage\\projecttwo\\projecttwo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AB5CACF1-5078-47F9-A496-A3EED9FEAF54}|ProjectTwo\\ProjectTwo.csproj|solutionrelative:projecttwo\\projecttwo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884943CC-2511-477B-A932-2E5CA083A2C5}|ProjectOne\\ProjectOne.csproj|d:\\route tasks\\c#\\test\\nugpackage\\projectone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{884943CC-2511-477B-A932-2E5CA083A2C5}|ProjectOne\\ProjectOne.csproj|solutionrelative:projectone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39AFD8C4-FEFD-4031-8735-B6812E5A2008}|ClassLibrary1\\FaceBookCommentsCreation.csproj|d:\\route tasks\\c#\\test\\nugpackage\\classlibrary1\\facebookcommentscreation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{39AFD8C4-FEFD-4031-8735-B6812E5A2008}|ClassLibrary1\\FaceBookCommentsCreation.csproj|solutionrelative:classlibrary1\\facebookcommentscreation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProjectTwo",
+              "DocumentMoniker": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ProjectTwo\\ProjectTwo.csproj",
+              "RelativeDocumentMoniker": "ProjectTwo\\ProjectTwo.csproj",
+              "ToolTip": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ProjectTwo\\ProjectTwo.csproj",
+              "RelativeToolTip": "ProjectTwo\\ProjectTwo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-29T14:25:55.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ProjectTwo\\Program.cs",
+              "RelativeDocumentMoniker": "ProjectTwo\\Program.cs",
+              "ToolTip": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ProjectTwo\\Program.cs",
+              "RelativeToolTip": "ProjectTwo\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T14:24:42.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FaceBookCommentsCreation.csproj",
+              "DocumentMoniker": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ClassLibrary1\\FaceBookCommentsCreation.csproj",
+              "RelativeDocumentMoniker": "ClassLibrary1\\FaceBookCommentsCreation.csproj",
+              "ToolTip": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ClassLibrary1\\FaceBookCommentsCreation.csproj",
+              "RelativeToolTip": "ClassLibrary1\\FaceBookCommentsCreation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-29T13:37:24.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ProjectOne\\Program.cs",
+              "RelativeDocumentMoniker": "ProjectOne\\Program.cs",
+              "ToolTip": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ProjectOne\\Program.cs",
+              "RelativeToolTip": "ProjectOne\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:16:36.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FaceBookComments.cs",
+              "DocumentMoniker": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ClassLibrary1\\FaceBookComments.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\FaceBookComments.cs",
+              "ToolTip": "D:\\Route Tasks\\C#\\Test\\Nugpackage\\ClassLibrary1\\FaceBookComments.cs",
+              "RelativeToolTip": "ClassLibrary1\\FaceBookComments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T12:57:10.198Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+D:\Route Tasks\C#\Test\Inheritance\obj\Debug\net5.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Inheritance\obj\Debug\net5.0\Inheritance.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Inheritance\obj\Debug\net5.0\Inheritance.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Inheritance\obj\Debug\net5.0\Inheritance.csproj.CoreCompileInputs.cache

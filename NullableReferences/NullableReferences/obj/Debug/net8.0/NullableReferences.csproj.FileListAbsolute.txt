@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\bin\Debug\net8.0\NullableReferences.exe
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\bin\Debug\net8.0\NullableReferences.deps.json
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\bin\Debug\net8.0\NullableReferences.runtimeconfig.json
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\bin\Debug\net8.0\NullableReferences.dll
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\bin\Debug\net8.0\NullableReferences.pdb
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\obj\Debug\net8.0\NullableReferences.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\obj\Debug\net8.0\NullableReferences.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\obj\Debug\net8.0\NullableReferences.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\obj\Debug\net8.0\NullableReferences.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\obj\Debug\net8.0\NullableReferences.sourcelink.json
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\obj\Debug\net8.0\NullableReferences.dll
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\obj\Debug\net8.0\refint\NullableReferences.dll
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\obj\Debug\net8.0\NullableReferences.pdb
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\obj\Debug\net8.0\NullableReferences.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\NullableReferences\NullableReferences\obj\Debug\net8.0\ref\NullableReferences.dll

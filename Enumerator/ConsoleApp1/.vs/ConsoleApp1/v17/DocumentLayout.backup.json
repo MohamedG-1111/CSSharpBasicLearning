@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Route Tasks\\C#\\Test\\Enumerator\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F84D0E5C-0B9C-4FC8-A134-5D4246433864}|EnumerableWithYield\\EnumerableWithYield.csproj|d:\\route tasks\\c#\\test\\enumerator\\consoleapp1\\enumerablewithyield\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F84D0E5C-0B9C-4FC8-A134-5D4246433864}|EnumerableWithYield\\EnumerableWithYield.csproj|solutionrelative:enumerablewithyield\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84D0E5C-0B9C-4FC8-A134-5D4246433864}|EnumerableWithYield\\EnumerableWithYield.csproj|d:\\route tasks\\c#\\test\\enumerator\\consoleapp1\\enumerablewithyield\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F84D0E5C-0B9C-4FC8-A134-5D4246433864}|EnumerableWithYield\\EnumerableWithYield.csproj|solutionrelative:enumerablewithyield\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2809A6D-D408-47D7-9C4D-7A68C261E6A5}|EnumeratorWithGeneric\\EnumeratorWithGeneric.csproj|d:\\route tasks\\c#\\test\\enumerator\\consoleapp1\\enumeratorwithgeneric\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2809A6D-D408-47D7-9C4D-7A68C261E6A5}|EnumeratorWithGeneric\\EnumeratorWithGeneric.csproj|solutionrelative:enumeratorwithgeneric\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2809A6D-D408-47D7-9C4D-7A68C261E6A5}|EnumeratorWithGeneric\\EnumeratorWithGeneric.csproj|d:\\route tasks\\c#\\test\\enumerator\\consoleapp1\\enumeratorwithgeneric\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2809A6D-D408-47D7-9C4D-7A68C261E6A5}|EnumeratorWithGeneric\\EnumeratorWithGeneric.csproj|solutionrelative:enumeratorwithgeneric\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04D54339-644E-4250-A378-A5478062B84A}|ConsoleApp1\\Enumerator.csproj|d:\\route tasks\\c#\\test\\enumerator\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04D54339-644E-4250-A378-A5478062B84A}|ConsoleApp1\\Enumerator.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Route Tasks\\C#\\Test\\Enumerator\\ConsoleApp1\\EnumerableWithYield\\Student.cs",
+              "RelativeDocumentMoniker": "EnumerableWithYield\\Student.cs",
+              "ToolTip": "D:\\Route Tasks\\C#\\Test\\Enumerator\\ConsoleApp1\\EnumerableWithYield\\Student.cs",
+              "RelativeToolTip": "EnumerableWithYield\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T10:43:13.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Route Tasks\\C#\\Test\\Enumerator\\ConsoleApp1\\EnumerableWithYield\\Program.cs",
+              "RelativeDocumentMoniker": "EnumerableWithYield\\Program.cs",
+              "ToolTip": "D:\\Route Tasks\\C#\\Test\\Enumerator\\ConsoleApp1\\EnumerableWithYield\\Program.cs",
+              "RelativeToolTip": "EnumerableWithYield\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwDwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T10:42:25.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Route Tasks\\C#\\Test\\Enumerator\\ConsoleApp1\\EnumeratorWithGeneric\\Student.cs",
+              "RelativeDocumentMoniker": "EnumeratorWithGeneric\\Student.cs",
+              "ToolTip": "D:\\Route Tasks\\C#\\Test\\Enumerator\\ConsoleApp1\\EnumeratorWithGeneric\\Student.cs",
+              "RelativeToolTip": "EnumeratorWithGeneric\\Student.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T09:55:44.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Route Tasks\\C#\\Test\\Enumerator\\ConsoleApp1\\EnumeratorWithGeneric\\Program.cs",
+              "RelativeDocumentMoniker": "EnumeratorWithGeneric\\Program.cs",
+              "ToolTip": "D:\\Route Tasks\\C#\\Test\\Enumerator\\ConsoleApp1\\EnumeratorWithGeneric\\Program.cs",
+              "RelativeToolTip": "EnumeratorWithGeneric\\Program.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAkwGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T09:47:01.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Route Tasks\\C#\\Test\\Enumerator\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "D:\\Route Tasks\\C#\\Test\\Enumerator\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T09:42:44.268Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

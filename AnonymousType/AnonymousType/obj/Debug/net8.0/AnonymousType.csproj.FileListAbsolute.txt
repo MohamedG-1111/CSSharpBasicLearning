@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\bin\Debug\net8.0\AnonymousType.exe
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\bin\Debug\net8.0\AnonymousType.deps.json
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\bin\Debug\net8.0\AnonymousType.runtimeconfig.json
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\bin\Debug\net8.0\AnonymousType.dll
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\bin\Debug\net8.0\AnonymousType.pdb
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\obj\Debug\net8.0\AnonymousType.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\obj\Debug\net8.0\AnonymousType.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\obj\Debug\net8.0\AnonymousType.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\obj\Debug\net8.0\AnonymousType.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\obj\Debug\net8.0\AnonymousType.sourcelink.json
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\obj\Debug\net8.0\AnonymousType.dll
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\obj\Debug\net8.0\refint\AnonymousType.dll
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\obj\Debug\net8.0\AnonymousType.pdb
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\obj\Debug\net8.0\AnonymousType.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\AnonymousType\AnonymousType\obj\Debug\net8.0\ref\AnonymousType.dll

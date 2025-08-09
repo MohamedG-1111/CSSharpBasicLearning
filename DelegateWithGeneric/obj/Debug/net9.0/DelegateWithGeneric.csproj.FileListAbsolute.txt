@@ -1,0 +1,14 @@
+D:\Route Tasks\C#\Test\DelegateWithGeneric\bin\Debug\net9.0\DelegateWithGeneric.exe
+D:\Route Tasks\C#\Test\DelegateWithGeneric\bin\Debug\net9.0\DelegateWithGeneric.deps.json
+D:\Route Tasks\C#\Test\DelegateWithGeneric\bin\Debug\net9.0\DelegateWithGeneric.runtimeconfig.json
+D:\Route Tasks\C#\Test\DelegateWithGeneric\bin\Debug\net9.0\DelegateWithGeneric.dll
+D:\Route Tasks\C#\Test\DelegateWithGeneric\bin\Debug\net9.0\DelegateWithGeneric.pdb
+D:\Route Tasks\C#\Test\DelegateWithGeneric\obj\Debug\net9.0\DelegateWithGeneric.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\DelegateWithGeneric\obj\Debug\net9.0\DelegateWithGeneric.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\DelegateWithGeneric\obj\Debug\net9.0\DelegateWithGeneric.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\DelegateWithGeneric\obj\Debug\net9.0\DelegateWithGeneric.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\DelegateWithGeneric\obj\Debug\net9.0\DelegateWithGeneric.dll
+D:\Route Tasks\C#\Test\DelegateWithGeneric\obj\Debug\net9.0\refint\DelegateWithGeneric.dll
+D:\Route Tasks\C#\Test\DelegateWithGeneric\obj\Debug\net9.0\DelegateWithGeneric.pdb
+D:\Route Tasks\C#\Test\DelegateWithGeneric\obj\Debug\net9.0\DelegateWithGeneric.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\DelegateWithGeneric\obj\Debug\net9.0\ref\DelegateWithGeneric.dll

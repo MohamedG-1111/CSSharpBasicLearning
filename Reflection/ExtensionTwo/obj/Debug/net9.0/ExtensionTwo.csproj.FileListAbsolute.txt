@@ -1,0 +1,15 @@
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\bin\Debug\net9.0\ExtensionTwo.exe
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\bin\Debug\net9.0\ExtensionTwo.deps.json
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\bin\Debug\net9.0\ExtensionTwo.runtimeconfig.json
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\bin\Debug\net9.0\ExtensionTwo.dll
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\bin\Debug\net9.0\ExtensionTwo.pdb
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\obj\Debug\net9.0\ExtensionTwo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\obj\Debug\net9.0\ExtensionTwo.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\obj\Debug\net9.0\ExtensionTwo.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\obj\Debug\net9.0\ExtensionTwo.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\obj\Debug\net9.0\ExtensionTwo.sourcelink.json
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\obj\Debug\net9.0\ExtensionTwo.dll
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\obj\Debug\net9.0\refint\ExtensionTwo.dll
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\obj\Debug\net9.0\ExtensionTwo.pdb
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\obj\Debug\net9.0\ExtensionTwo.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Reflection\ExtensionTwo\obj\Debug\net9.0\ref\ExtensionTwo.dll

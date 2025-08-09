@@ -1,0 +1,14 @@
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\bin\Debug\net9.0\Exceptions.exe
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\bin\Debug\net9.0\Exceptions.deps.json
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\bin\Debug\net9.0\Exceptions.runtimeconfig.json
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\bin\Debug\net9.0\Exceptions.dll
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\bin\Debug\net9.0\Exceptions.pdb
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.AssemblyInfoInputs.cache
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.AssemblyInfo.cs
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.csproj.CoreCompileInputs.cache
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.dll
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\obj\Debug\net9.0\refint\Exceptions.dll
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.pdb
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.genruntimeconfig.cache
+D:\Route Tasks\C#\Test\Exceptions\Exceptions\obj\Debug\net9.0\ref\Exceptions.dll
